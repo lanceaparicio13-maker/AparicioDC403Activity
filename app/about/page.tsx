@@ -11,7 +11,7 @@ export default function AboutPage() {
       </p>
 
       <p>
-        Come and learn with awehh
+        Come and learn with me awehh
       </p>
     </main>
   );
